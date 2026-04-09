@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>暨大樂學健康福祉園區 BOT案 — 審查意見關係架構圖</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Microsoft JhengHei", "PingFang TC", sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e8eef5 100%);
+    margin: 0; padding: 30px; color: #2c3e50;
+  }
+  h1 {
+    text-align: center; color: #1a3a5c; margin-bottom: 6px;
+    font-size: 26px; letter-spacing: 1px;
+  }
+  .subtitle {
+    text-align: center; color: #6b7c8c; margin-bottom: 30px; font-size: 14px;
+  }
+
+  /* 中央案件 */
+  .center {
+    max-width: 880px; margin: 0 auto 30px;
+    background: linear-gradient(135deg, #1a3a5c, #2e5a8a);
+    color: #fff; padding: 22px 28px; border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(26,58,92,0.25);
+  }
+  .center h2 { margin: 0 0 12px; font-size: 20px; border-bottom: 1px solid rgba(255,255,255,0.3); padding-bottom: 8px; }
+  .meta-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px 20px; font-size: 13px;
+  }
+  .meta-grid div { padding: 4px 0; }
+  .meta-grid b { color: #ffd966; }
+
+  /* 委員列 */
+  .reviewers {
+    max-width: 1100px; margin: 0 auto 25px;
+    background: #fff; border-radius: 12px; padding: 16px 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  }
+  .reviewers h3 { margin: 0 0 10px; color: #1a3a5c; font-size: 15px; }
+  .reviewer-list { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    background: #eaf2fb; color: #1a3a5c; padding: 6px 12px;
+    border-radius: 16px; font-size: 12px; border: 1px solid #c7dcf0;
+  }
+
+  /* 八大面向 */
+  .grid {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+  }
+  .card {
+    background: #fff; border-radius: 12px; padding: 16px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    border-top: 4px solid var(--c);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,0.12); }
+  .card .num {
+    display: inline-block; width: 28px; height: 28px; line-height: 28px;
+    text-align: center; border-radius: 50%; color: #fff;
+    background: var(--c); font-weight: bold; font-size: 14px; margin-right: 8px;
+  }
+  .card h4 {
+    margin: 0 0 10px; font-size: 15px; color: #1a3a5c;
+    display: flex; align-items: center;
+  }
+  .card ul { margin: 0; padding-left: 18px; font-size: 12.5px; line-height: 1.7; color: #455a6e; }
+  .card ul li { margin-bottom: 4px; }
+  .card .src {
+    margin-top: 10px; padding-top: 8px; border-top: 1px dashed #dde4ec;
+    font-size: 11px; color: #8a99a8;
+  }
+
+  .c1 { --c: #e74c3c; }
+  .c2 { --c: #e67e22; }
+  .c3 { --c: #f39c12; }
+  .c4 { --c: #27ae60; }
+  .c5 { --c: #16a085; }
+  .c6 { --c: #2980b9; }
+  .c7 { --c: #8e44ad; }
+  .c8 { --c: #34495e; }
+
+  /* 程序性意見 */
+  .footer-card {
+    max-width: 1200px; margin: 16px auto 0;
+    background: #fff8e1; border-left: 5px solid #f1c40f;
+    padding: 14px 20px; border-radius: 8px; font-size: 13px; color: #5c4a1a;
+  }
+  .footer-card b { color: #8a6d0c; }
+
+  @media (max-width: 1000px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 600px)  { .grid { grid-template-columns: 1fr; } .meta-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<h1>國立暨南國際大學 樂學健康福祉園區 BOT 案</h1>
+<div class="subtitle">審查意見關係架構圖（第一次 + 第二次審查彙整）</div>
+
+<!-- 中央案件資訊 -->
+<div class="center">
+  <h2>📌 案件基本資訊</h2>
+  <div class="meta-grid">
+    <div><b>申請人：</b>埔基醫療財團法人</div>
+    <div><b>辦理方式：</b>促參法第 46 條 民間自提 BOT</div>
+    <div><b>基地：</b>南投縣埔里鎮桃源段 205 地號（55,213.92 ㎡）</div>
+    <div><b>分區：</b>山坡地保育區／特定目的事業用地</div>
+    <div><b>建蔽率／容積率：</b>60% / 180%（法定）</div>
+    <div><b>公共建設類別：</b>文教及影視音設施</div>
+    <div><b>中央目的事業主管機關：</b>教育部</div>
+    <div><b>主辦／執行機關：</b>教育部 ／ 暨南國際大學</div>
+  </div>
+  <div style="margin-top:14px; padding-top:12px; border-top:1px solid rgba(255,255,255,0.3); font-size:13px;">
+    <b style="color:#ffd966; font-size:15px;">🏗️ 整體開發規模</b>
+    <div class="meta-grid" style="margin-top:8px;">
+      <div><b>基地總面積：</b>約 55,213.92 ㎡（約 5.5 公頃 / 約 16,700 坪）</div>
+      <div><b>主體事業床數：</b><b style="color:#ffd966;">住宿式長照機構共 120 床</b></div>
+      <div><b>建築總棟數：</b>5 棟（第一期 4 棟 + 第二期 1 棟）</div>
+      <div><b>建築最高樓層：</b>地上 2 層 + 屋突機房（無地下層）</div>
+      <div><b>總建築面積：</b>約 4,264 ㎡（一期 2,486 + 二期 1,778）</div>
+      <div><b>總樓地板面積：</b>約 8,109 ㎡（一期 4,410 + 二期 3,699）</div>
+      <div><b>整體實設建蔽率：</b>約 7.7%（法定 60%）</div>
+      <div><b>整體實設容積率：</b>約 14.7%（法定 180%）</div>
+      <div><b>居室淨高：</b>住宿類 ≧ 2.35 m ／ 非住宿類 ≧ 2.5 m</div>
+      <div><b>停車空間：</b>小型車 34 位、無障礙 5 位、機車 50 位</div>
+    </div>
+  </div>
+</div>
+
+<!-- 建築量體一覽表 -->
+<div style="max-width:1100px; margin:20px auto 25px; background:#fff; border-radius:12px; padding:18px 22px; box-shadow:0 4px 12px rgba(0,0,0,0.06);">
+  <h3 style="margin:0 0 12px; color:#1a3a5c; font-size:16px;">🏢 建築量體一覽（依空間規劃表 3-2-1、3-2-2）</h3>
+  <table style="width:100%; border-collapse:collapse; font-size:12.5px;">
+    <thead>
+      <tr style="background:#1a3a5c; color:#fff;">
+        <th style="padding:8px; text-align:center;">期別</th>
+        <th style="padding:8px; text-align:center;">棟別</th>
+        <th style="padding:8px; text-align:center;">樓層</th>
+        <th style="padding:8px; text-align:left;">空間機能</th>
+        <th style="padding:8px; text-align:right;">樓地板 (㎡)</th>
+        <th style="padding:8px; text-align:center;">床數</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr style="background:#f7fafd;">
+        <td rowspan="5" style="padding:8px; text-align:center; vertical-align:middle; background:#eaf2fb;"><b>第一期</b><br>4 棟</td>
+        <td rowspan="3" style="padding:8px; text-align:center; vertical-align:middle;"><b>A 棟</b></td>
+        <td style="padding:8px; text-align:center;">屋突</td>
+        <td style="padding:8px;">機房</td>
+        <td style="padding:8px; text-align:right;">143</td>
+        <td style="padding:8px; text-align:center;">—</td>
+      </tr>
+      <tr>
+        <td style="padding:8px; text-align:center;">2F</td>
+        <td style="padding:8px;">住宿式（單人房 30 間）、隔離房、宗教室、活動／交誼／工作站</td>
+        <td style="padding:8px; text-align:right;">1,778</td>
+        <td style="padding:8px; text-align:center;">30</td>
+      </tr>
+      <tr style="background:#f7fafd;">
+        <td style="padding:8px; text-align:center;">1F</td>
+        <td style="padding:8px;">住宿式（單人 18 + 雙人 6）、隔離房、宗教室、會議室、交誼／工作站</td>
+        <td style="padding:8px; text-align:right;">1,778</td>
+        <td style="padding:8px; text-align:center;">30</td>
+      </tr>
+      <tr>
+        <td style="padding:8px; text-align:center;"><b>B 棟</b></td>
+        <td style="padding:8px; text-align:center;">1F</td>
+        <td style="padding:8px;">長照餐廳</td>
+        <td style="padding:8px; text-align:right;">264</td>
+        <td style="padding:8px; text-align:center;">—</td>
+      </tr>
+      <tr style="background:#f7fafd;">
+        <td style="padding:8px; text-align:center;"><b>C 棟</b></td>
+        <td style="padding:8px; text-align:center;">1F</td>
+        <td style="padding:8px;">配電機房</td>
+        <td style="padding:8px; text-align:right;">330</td>
+        <td style="padding:8px; text-align:center;">—</td>
+      </tr>
+      <tr>
+        <td colspan="2"></td>
+        <td style="padding:8px; text-align:center;"><b>D 棟</b></td>
+        <td style="padding:8px;">1F：長照宗教室</td>
+        <td style="padding:8px; text-align:right;">117</td>
+        <td style="padding:8px; text-align:center;">—</td>
+      </tr>
+      <tr style="background:#fff8e1;">
+        <td colspan="4" style="padding:8px; text-align:right;"><b>第一期小計</b>（戶外：3 無障礙+20 小型+20 機車）</td>
+        <td style="padding:8px; text-align:right;"><b>4,410</b></td>
+        <td style="padding:8px; text-align:center;"><b>60</b></td>
+      </tr>
+      <tr>
+        <td rowspan="3" style="padding:8px; text-align:center; vertical-align:middle; background:#eaf2fb;"><b>第二期</b><br>1 棟</td>
+        <td rowspan="3" style="padding:8px; text-align:center; vertical-align:middle;"><b>E 棟</b></td>
+        <td style="padding:8px; text-align:center;">屋突</td>
+        <td style="padding:8px;">機房</td>
+        <td style="padding:8px; text-align:right;">143</td>
+        <td style="padding:8px; text-align:center;">—</td>
+      </tr>
+      <tr style="background:#f7fafd;">
+        <td style="padding:8px; text-align:center;">2F</td>
+        <td style="padding:8px;">住宿式（單人 30 間）、隔離房、活動／交誼／工作站</td>
+        <td style="padding:8px; text-align:right;">1,778</td>
+        <td style="padding:8px; text-align:center;">30</td>
+      </tr>
+      <tr>
+        <td style="padding:8px; text-align:center;">1F</td>
+        <td style="padding:8px;">住宿式（單人 18 + 雙人 6）、隔離房、會議室、超市、交誼／工作站</td>
+        <td style="padding:8px; text-align:right;">1,778</td>
+        <td style="padding:8px; text-align:center;">30</td>
+      </tr>
+      <tr style="background:#fff8e1;">
+        <td colspan="4" style="padding:8px; text-align:right;"><b>第二期小計</b>（戶外：2 無障礙+14 小型+30 機車）</td>
+        <td style="padding:8px; text-align:right;"><b>3,699</b></td>
+        <td style="padding:8px; text-align:center;"><b>60</b></td>
+      </tr>
+      <tr style="background:#1a3a5c; color:#fff;">
+        <td colspan="4" style="padding:10px; text-align:right;"><b>合計（5 棟）</b></td>
+        <td style="padding:10px; text-align:right;"><b>8,109 ㎡</b></td>
+        <td style="padding:10px; text-align:center;"><b>120 床</b></td>
+      </tr>
+    </tbody>
+  </table>
+  <div style="margin-top:10px; font-size:11.5px; color:#8a99a8;">
+    註：本案後續實質規劃以民間機構依法彈性自行提出之投資執行計畫書為準，並經主辦機關審查同意。
+  </div>
+</div>
+
+<!-- 基地位置圖 -->
+<div style="max-width:1200px; margin:25px auto; background:#fff; border-radius:12px; padding:20px 24px; box-shadow:0 4px 14px rgba(0,0,0,0.08);">
+  <h3 style="margin:0 0 14px; color:#1a3a5c; font-size:16px;">🗺️ 基地位置與範圍（取自報告書 P36）</h3>
+  <div style="text-align:center;">
+    <img src="plans/site_map.png" alt="基地位置與範圍示意圖" style="max-width:95%; border:1px solid #dde4ec; border-radius:6px;">
+    <div style="font-size:12px; color:#5a6b7c; margin-top:6px;">圖 1-4-1 本基地位置與範圍示意圖</div>
+  </div>
+</div>
+
+<!-- 平面配置圖 -->
+<div style="max-width:1200px; margin:25px auto; background:#fff; border-radius:12px; padding:20px 24px; box-shadow:0 4px 14px rgba(0,0,0,0.08);">
+  <h3 style="margin:0 0 14px; color:#1a3a5c; font-size:16px;">📐 平面配置圖（取自報告書 P91～P93）</h3>
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:18px;">
+    <div style="text-align:center;">
+      <img src="plans/p105.png" alt="基地總配置圖" style="width:100%; border:1px solid #dde4ec; border-radius:6px;">
+      <div style="font-size:12px; color:#5a6b7c; margin-top:6px;">圖 2-4-2 暨大 BOT 案基地總配置圖</div>
+    </div>
+    <div style="text-align:center;">
+      <img src="plans/p106.png" alt="1F／2F 平面配置圖" style="width:100%; border:1px solid #dde4ec; border-radius:6px;">
+      <div style="font-size:12px; color:#5a6b7c; margin-top:6px;">圖 2-4-3 長照機構 1F / 2F 平面配置圖</div>
+    </div>
+    <div style="text-align:center; grid-column: span 2;">
+      <img src="plans/p107.png" alt="公共空間平面圖" style="max-width:60%; border:1px solid #dde4ec; border-radius:6px;">
+      <div style="font-size:12px; color:#5a6b7c; margin-top:6px;">圖 2-4-4 長照機構 1F 公共空間平面配置圖</div>
+    </div>
+  </div>
+</div>
+
+<!-- 財務可行性分析 -->
+<div style="max-width:1200px; margin:25px auto; background:#fff; border-radius:12px; padding:20px 24px; box-shadow:0 4px 14px rgba(0,0,0,0.08); border-top:5px solid #c0392b;">
+  <h3 style="margin:0 0 14px; color:#1a3a5c; font-size:17px;">💰 財務可行性分析（報告書第七章）</h3>
+
+  <div style="background:#f8f9fb; padding:14px 18px; border-radius:8px; margin-bottom:14px; font-size:13px; line-height:1.8;">
+    <b style="color:#c0392b;">▎基本假設參數</b><br>
+    特許年期：<b>50 年</b>（興建期一期 3 年＋二期 2 年，全面營運 43 年）｜
+    物價上漲率：2% ｜地價上漲率：1.0131% ｜營所稅：20% ｜房屋稅：3% ｜
+    股東權益報酬率：5% ｜自有資金：40% ｜融資：60%（銀行貸款 20 年）｜
+    貸款利率：3.2% ｜折現率（WACC）：3.536% ｜重置：營運後每 10 年提列工程經費 3%
+  </div>
+
+  <div style="background:#f8f9fb; padding:14px 18px; border-radius:8px; margin-bottom:14px; font-size:13px; line-height:1.8;">
+    <b style="color:#c0392b;">▎期初投資與營運</b><br>
+    期初投資：<b>方案一約 6.0 億</b>（一期 3 億 + 二期 3 億）｜<b>方案二約 6.5 億</b>｜
+    每床每月收費：<b>60,000 元（單人房）</b>｜
+    入住率：第 1 年 80%，每年成長 10%，至 100% 趨穩｜
+    人力編制：<b>54 人</b>（負責人 1、護理長 1、護理師 12、照服員 34、社工 2、行政 2、總務 2）｜
+    教研成本：每年 120 萬｜房屋稅及地價稅：140 萬／年
+  </div>
+
+  <h4 style="color:#1a3a5c; margin:18px 0 8px;">📊 兩方案財務效益比較</h4>
+  <table style="width:100%; border-collapse:collapse; font-size:12.5px;">
+    <thead>
+      <tr style="background:#1a3a5c; color:#fff;">
+        <th style="padding:9px; text-align:left;">指標</th>
+        <th style="padding:9px; text-align:center;">評估標準</th>
+        <th style="padding:9px; text-align:center;">方案一<br>（主體事業）</th>
+        <th style="padding:9px; text-align:center;">方案二<br>（主體+附屬事業）</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td style="padding:8px; border-bottom:1px solid #eee;">期初投資</td><td style="text-align:center;">—</td><td style="text-align:center;">約 6.0 億</td><td style="text-align:center;"><b style="color:#27ae60;">約 6.5 億</b></td></tr>
+      <tr style="background:#f7fafd;"><td style="padding:8px; border-bottom:1px solid #eee;">股權報酬率 (Equity IRR)</td><td style="text-align:center;">≧ 5%</td><td style="text-align:center; color:#c0392b;">4.42% ❌</td><td style="text-align:center; color:#27ae60;"><b>6.43% ✓</b></td></tr>
+      <tr><td style="padding:8px; border-bottom:1px solid #eee;">股權淨現值 (Equity NPV)</td><td style="text-align:center;">&gt; 0</td><td style="text-align:center; color:#c0392b;">-3,491 萬 ❌</td><td style="text-align:center; color:#27ae60;"><b>+9,442 萬 ✓</b></td></tr>
+      <tr style="background:#f7fafd;"><td style="padding:8px; border-bottom:1px solid #eee;">計畫報酬率 (Project IRR)</td><td style="text-align:center;">&gt; 3.536%</td><td style="text-align:center; color:#27ae60;">3.66% ✓</td><td style="text-align:center; color:#27ae60;"><b>4.46% ✓</b></td></tr>
+      <tr><td style="padding:8px; border-bottom:1px solid #eee;">計畫淨現值 (Project NPV)</td><td style="text-align:center;">&gt; 0</td><td style="text-align:center; color:#27ae60;">+7,302 萬 ✓</td><td style="text-align:center; color:#27ae60;"><b>+2.61 億 ✓</b></td></tr>
+      <tr style="background:#f7fafd;"><td style="padding:8px; border-bottom:1px solid #eee;">自償能力 (PI)</td><td style="text-align:center;">≧ 1</td><td style="text-align:center; color:#27ae60;">2.27 ✓</td><td style="text-align:center; color:#27ae60;"><b>2.91 ✓</b></td></tr>
+      <tr><td style="padding:8px; border-bottom:1px solid #eee;">回收年限（名目）</td><td style="text-align:center;">越短越好</td><td style="text-align:center;">第 31 年</td><td style="text-align:center;"><b>第 27 年</b></td></tr>
+      <tr style="background:#f7fafd;"><td style="padding:8px;">回收年限（折現）</td><td style="text-align:center;">—</td><td style="text-align:center;">第 43 年</td><td style="text-align:center;"><b>第 32 年</b></td></tr>
+    </tbody>
+  </table>
+
+  <h4 style="color:#1a3a5c; margin:18px 0 8px;">💼 變動權利金級距（依年度營業收入累進）</h4>
+  <table style="width:100%; border-collapse:collapse; font-size:12.5px;">
+    <thead>
+      <tr style="background:#34495e; color:#fff;">
+        <th style="padding:8px;">營業收入級距</th>
+        <th style="padding:8px;">方案一比例</th>
+        <th style="padding:8px;">方案二比例</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td style="padding:7px; text-align:center; border-bottom:1px solid #eee;">1 億元以下</td><td style="text-align:center;">0.2%</td><td style="text-align:center;">0.5%</td></tr>
+      <tr style="background:#f7fafd;"><td style="padding:7px; text-align:center; border-bottom:1px solid #eee;">1～2 億元</td><td style="text-align:center;">0.5%</td><td style="text-align:center;">1.0%</td></tr>
+      <tr><td style="padding:7px; text-align:center; border-bottom:1px solid #eee;">2～3 億元</td><td style="text-align:center;">1.0%</td><td style="text-align:center;">1.5%</td></tr>
+      <tr style="background:#f7fafd;"><td style="padding:7px; text-align:center;">超過 3 億元</td><td style="text-align:center;">2.0%</td><td style="text-align:center;">2.0%</td></tr>
+    </tbody>
+  </table>
+
+  <h4 style="color:#1a3a5c; margin:18px 0 8px;">📉 敏感性分析（方案二 IRR 變動）</h4>
+  <table style="width:100%; border-collapse:collapse; font-size:12.5px;">
+    <thead>
+      <tr style="background:#34495e; color:#fff;">
+        <th style="padding:8px;">變動項目</th>
+        <th style="padding:8px;">80%</th><th style="padding:8px;">90%</th>
+        <th style="padding:8px;">100%（基準）</th>
+        <th style="padding:8px;">110%</th><th style="padding:8px;">120%</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td style="padding:7px; text-align:center; border-bottom:1px solid #eee;">投資成本</td>
+        <td style="text-align:center;">9.35%</td><td style="text-align:center;">7.44%</td>
+        <td style="text-align:center; background:#fff8e1;"><b>6.23%</b></td>
+        <td style="text-align:center;">5.34%</td><td style="text-align:center;">4.63%</td></tr>
+      <tr style="background:#f7fafd;"><td style="padding:7px; text-align:center; border-bottom:1px solid #eee;">營運收入</td>
+        <td style="text-align:center;">—</td><td style="text-align:center;">—</td>
+        <td style="text-align:center; background:#fff8e1;"><b>6.23%</b></td>
+        <td style="text-align:center;">9.72%</td><td style="text-align:center;">13.35%</td></tr>
+      <tr><td style="padding:7px; text-align:center;">營運支出</td>
+        <td style="text-align:center;">11.97%</td><td style="text-align:center;">9.00%</td>
+        <td style="text-align:center; background:#fff8e1;"><b>6.23%</b></td>
+        <td style="text-align:center;">3.44%</td><td style="text-align:center;">—</td></tr>
+    </tbody>
+  </table>
+
+  <div style="margin-top:16px; padding:14px 18px; background:#fdf3e6; border-left:5px solid #e67e22; border-radius:6px; font-size:13px; line-height:1.8;">
+    <b style="color:#c0392b;">▎結論：條件可行</b><br>
+    • <b>方案一</b>（僅主體事業）：股權 IRR 4.42% 未達 5%，股權 NPV 為負，<b>單獨經營財務效益不足</b>。<br>
+    • <b>方案二</b>（主體+附屬事業）：所有指標皆達標，<b>具財務效益但屬「條件可行」</b>。<br>
+    • 因升息、經濟趨緩、消費信心下滑，民間投資保守，建議：<br>
+    　① 學校面：給予 50 年特許年期、優先定約、協助優惠貸款；<br>
+    　② 廠商面：開源（附屬事業如高齡飲食）、節流（人事／管理成本控管）。
+  </div>
+</div>
+
+<!-- 工作流程圖 -->
+<div style="max-width:1200px; margin:25px auto; background:#fff; border-radius:12px; padding:20px 24px; box-shadow:0 4px 14px rgba(0,0,0,0.08);">
+  <h3 style="margin:0 0 14px; color:#1a3a5c; font-size:16px;">🔄 本案主要工作流程（取自報告書 P35）</h3>
+  <div style="text-align:center;">
+    <img src="plans/p049.png" alt="本案主要工作流程圖" style="max-width:65%; border:1px solid #dde4ec; border-radius:6px;">
+    <div style="font-size:12px; color:#5a6b7c; margin-top:6px;">圖 1-3-1 本案主要工作流程圖</div>
+  </div>
+</div>
+
+<!-- 委員列 -->
+<div class="reviewers">
+  <h3>👥 審查意見來源</h3>
+  <div class="reviewer-list">
+    <span class="chip">教育部業務單位</span>
+    <span class="chip">國立暨南國際大學</span>
+    <span class="chip">張遠萍 委員</span>
+    <span class="chip">謝淑惠 委員</span>
+    <span class="chip">黃育銘 副召集人</span>
+    <span class="chip">陳皆儒 委員</span>
+    <span class="chip">古明哲 召集人</span>
+    <span class="chip">促參業務單位</span>
+  </div>
+</div>
+
+<!-- 八大面向 -->
+<div class="grid">
+
+  <div class="card c1">
+    <h4><span class="num">1</span>計畫定位與服務範疇</h4>
+    <ul>
+      <li>應涵蓋健康／亞健康／疾病／復健各階段</li>
+      <li>不宜過度強調失能、失智、安寧</li>
+      <li>應著重長照前段服務</li>
+      <li>避免「失焦」於失能失智照護</li>
+    </ul>
+    <div class="src">張遠萍 ‧ 教育部</div>
+  </div>
+
+  <div class="card c2">
+    <h4><span class="num">2</span>申請人／校方角色分工</h4>
+    <ul>
+      <li>申請人才是 BOT 主體</li>
+      <li>校方屬「協助與監督」角色</li>
+      <li>校方人員不宜列入團隊籌組</li>
+      <li>長照機構籌設由申請人負責</li>
+      <li>學校與申請人為合作關係</li>
+    </ul>
+    <div class="src">張遠萍 ‧ 謝淑惠 ‧ 陳皆儒 ‧ 古明哲 ‧ 業務單位</div>
+  </div>
+
+  <div class="card c3">
+    <h4><span class="num">3</span>教研銜接與跨域整合</h4>
+    <ul>
+      <li>須說明與教研、學生實習銜接</li>
+      <li>整合校內護理／心理／資訊／公衛等系所</li>
+      <li>納入 AI、知識管理、國際合作網絡</li>
+      <li>強化教學研究空間利用</li>
+      <li>結合社區式長照服務</li>
+    </ul>
+    <div class="src">張遠萍 ‧ 謝淑惠 ‧ 黃育銘 ‧ 古明哲</div>
+  </div>
+
+  <div class="card c4">
+    <h4><span class="num">4</span>市場分析與需求推估</h4>
+    <ul>
+      <li>補充申請人現有床位數及佔床率</li>
+      <li>客群推估（暨大退休／軍公教／在地長輩）</li>
+      <li>SWOT：與麗寶健康養生區之市場區隔</li>
+      <li>南投縣長照需求對本案之具體影響</li>
+    </ul>
+    <div class="src">張遠萍 ‧ 古明哲</div>
+  </div>
+
+  <div class="card c5">
+    <h4><span class="num">5</span>規劃設計／土地使用</h4>
+    <ul>
+      <li>配置圖須含健康／亞健康族群空間</li>
+      <li>建蔽率、容積率計算錯誤更正</li>
+      <li>分區應為「特定目的事業用地」</li>
+      <li>「社區小教堂」改為「宗教室」</li>
+      <li>平面圖解析度、示意圖納入報告</li>
+      <li>警衛辦公室面積 72.28 ㎡ 修正</li>
+      <li>B 棟長照餐廳停車類別檢討</li>
+    </ul>
+    <div class="src">陳皆儒 ‧ 古明哲 ‧ 業務單位 ‧ 教育部</div>
+  </div>
+
+  <div class="card c6">
+    <h4><span class="num">6</span>財務可行性／收費／融資</h4>
+    <ul>
+      <li>每床 6 萬元收費可行性、補助機會</li>
+      <li>廠商利潤（5%）是否高估</li>
+      <li>變動權利金級距重新評估</li>
+      <li>人事成本納入教研人員</li>
+      <li>資金來源（4 自籌 / 6 銀行）</li>
+      <li>土地租金依實際經營面積計收</li>
+      <li>南投縣收費標準審查原則檢討</li>
+      <li>附屬事業必要性、停車與餐飲收費</li>
+    </ul>
+    <div class="src">黃育銘 ‧ 陳皆儒 ‧ 古明哲 ‧ 業務單位 ‧ 教育部</div>
+  </div>
+
+  <div class="card c7">
+    <h4><span class="num">7</span>法規檢討／籌設依據</h4>
+    <ul>
+      <li>引用條文應為促參法第 46 條（非 42 條）</li>
+      <li>長服法第 22 條應引第 1 款（公立）</li>
+      <li>本業／附屬事業／附屬設施定義一致</li>
+      <li>短暫留宿是否涉旅宿業登記</li>
+      <li>環保署 → 環境部全文置換</li>
+      <li>「新竹縣政府」誤植應為南投縣</li>
+    </ul>
+    <div class="src">業務單位 ‧ 古明哲 ‧ 教育部</div>
+  </div>
+
+  <div class="card c8">
+    <h4><span class="num">8</span>施工時程／環評／水保</h4>
+    <ul>
+      <li>環評若由暨大辦理須與施工時程切割</li>
+      <li>山坡地水土保持須特別注意</li>
+      <li>水保程序建議由申請人辦理</li>
+      <li>工程經費估算與時程一致性</li>
+      <li>出流管制計畫書（基地 &gt; 2 公頃）</li>
+    </ul>
+    <div class="src">陳皆儒 ‧ 古明哲 ‧ 教育部</div>
+  </div>
+
+</div>
+
+<!-- 程序性意見 -->
+<div class="footer-card">
+  <b>📋 程序性／補充章節意見：</b>
+  每次審查意見回復對照表須保留並置於報告書最前 ‧
+  須補充「國家安全及資通安全疑慮之威脅」章節 ‧
+  須符合「公共服務需求」政策公告 ‧
+  須敘明 ESG 精神及 SDGs（第 3、4、8、11 項）對應
+</div>
+
+</body>
+</html>
